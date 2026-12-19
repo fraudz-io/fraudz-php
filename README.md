@@ -145,7 +145,7 @@ Examples for Laravel and plain-PHP webhooks are in [`examples/`](examples).
 
 ## Links
 
-- API reference: https://fraudz.io/docs/#server-api
+- API reference: https://fraudz.io/docs/server-api/
 - Other languages: [Python](https://github.com/fraudz-io/fraudz-python)
 - Support: hello@fraudz.io · Security reports: security@fraudz.io
 

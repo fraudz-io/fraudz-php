@@ -1,0 +1,40 @@
+{
+    "name": "fraudz/fraudz-php",
+    "description": "Official PHP SDK for Fraudz: detect AI bots, fake leads and click fraud. Score leads, IPs and visits 0-100 with a reason for every point, report outcomes and verify webhooks.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["fraudz", "fraud detection", "fraud prevention", "bot detection", "ai bot detection", "fake leads",
+        "lead validation", "lead scoring", "click fraud", "ad fraud", "disposable email", "email validation",
+        "ip reputation", "vpn detection", "spam prevention", "webhooks", "api client", "sdk"],
+    "homepage": "https://fraudz.io/docs/#libraries",
+    "authors": [{"name": "Fraudz", "email": "hello@fraudz.io", "homepage": "https://fraudz.io"}],
+    "support": {
+        "email": "hello@fraudz.io",
+        "issues": "https://github.com/fraudz-io/fraudz-php/issues",
+        "source": "https://github.com/fraudz-io/fraudz-php",
+        "docs": "https://fraudz.io/docs/#libraries"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "phpstan/phpstan": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {"Fraudz\\": "src/"}
+    },
+    "autoload-dev": {
+        "psr-4": {"Fraudz\\Tests\\": "tests/"}
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
